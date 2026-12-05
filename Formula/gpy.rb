@@ -1,8 +1,8 @@
 class Gpy < Formula
   desc "Fast shell prompt for Fish, Zsh and Bash with an agent-based architecture"
   homepage "https://github.com/jpease/gpy"
-  url "https://github.com/jpease/gpy/archive/refs/tags/v0.13.0.tar.gz"
-  sha256 "936b0e454790bf11a7e875692e6dba36e8bf42144cab0966857c26570ace5051"
+  url "https://github.com/jpease/gpy/archive/refs/tags/v0.14.0.tar.gz"
+  sha256 "d830744c95dd839256765e709c7553487eba38bd0bfcc18bdbff802dd4498291"
   license "GPL-3.0-or-later"
   head "https://github.com/jpease/gpy.git", branch: "main"
 
@@ -11,11 +11,6 @@ class Gpy < Formula
     strategy :github_latest
   end
 
-  bottle do
-    root_url "https://github.com/jpease/homebrew-tap/releases/download/gpy-0.13.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "31ae2c7113845a208279bf664b8e23a898ef3f8d5f9a44fcdfb5e5c65dfc1356"
-    sha256 cellar: :any,                 x86_64_linux:  "504f34797ee9703f76fa307b919a25f270ac6f7479b37ec6fca84c0d1ee090e6"
-  end
 
   depends_on "rust" => :build
 
