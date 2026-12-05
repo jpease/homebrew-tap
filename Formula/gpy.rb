@@ -11,6 +11,12 @@ class Gpy < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/jpease/homebrew-tap/releases/download/gpy-0.14.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cdc837cc6f04ddd3cbb2b94b33d0f3abbb103480839064164132efb059142e0f"
+    sha256 cellar: :any,                 x86_64_linux:  "d089bc452c3f0cd0908627c3f1240dc69411ed5136e94643481256e4577534bc"
+  end
+
   depends_on "rust" => :build
 
   def install
