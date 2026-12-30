@@ -1,8 +1,8 @@
 class Gpy < Formula
   desc "Fast shell prompt for Fish, Zsh and Bash with an agent-based architecture"
   homepage "https://github.com/jpease/gpy"
-  url "https://github.com/jpease/gpy/archive/refs/tags/v0.16.1.tar.gz"
-  sha256 "00630ee651366e34d91c5c2a4dd68b00f6cc3b15661c23acdb6def1c2c1cc85c"
+  url "https://github.com/jpease/gpy/archive/refs/tags/v0.17.0.tar.gz"
+  sha256 "1d1be04957d9dddf7b8e50fc03ea2b074872ee1f3fb8e4edad3cb038018915a1"
   license "GPL-3.0-or-later"
   head "https://github.com/jpease/gpy.git", branch: "main"
 
