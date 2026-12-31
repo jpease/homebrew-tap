@@ -12,9 +12,9 @@ class Gpy < Formula
   end
 
   bottle do
-    root_url "https://github.com/jpease/homebrew-tap/releases/download/gpy-0.17.2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d2ffa20f0d43c14fa5e8ff61be2c5bfa5215bb01af39593ca86509b08cabae64"
-    sha256 cellar: :any,                 x86_64_linux:  "a2d615e8a3f73d2193e1057090ac749fa820a0deaf94cca5ef7b4d02e7329933"
+    root_url "https://github.com/jpease/homebrew-tap/releases/download/gpy-0.17.3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d3b4062c170ec40ba2092733a197e309730dfcb09292a80b65f83400b55f0b2f"
+    sha256 cellar: :any,                 x86_64_linux:  "afe9f020a96fb6d6a21a6d5b754a065be35102707c28f617edf0ecfddc9ed681"
   end
 
   depends_on "rust" => :build
